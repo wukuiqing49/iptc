@@ -66,7 +66,7 @@ def render_watch(locale):
 <p>{esc(c['videoCopy'])}</p><p><a href="{VIDEO}">{esc(c['videoLink'])}</a></p>
 <section class="watch-transcript"><h2>{esc(c['transcript'])}</h2><p>{transcript}</p></section>
 <p><a href="{home}#screenshots">{esc(c['screensTitle'])}</a></p>{action(c)}
-</main><footer><p>CaptionMeta · <a href="{home}support.html">{'帮助与支持' if zh else 'Help and support'}</a></p></footer>
+</main><footer><p>CaptionMeta · <a href="{home}support">{'帮助与支持' if zh else 'Help and support'}</a></p></footer>
 <script src="/assets/app.js" defer></script></body></html>'''
 
 
@@ -151,10 +151,17 @@ def metadata(soup, locale, canonical, title, description, prefix, primary, versi
     for tag in list(soup.head.find_all('link')):
         if 'icon' in ' '.join(tag.get('rel', [])):
             tag.decompose()
-        elif 'alternate' in tag.get('rel', []):
-            if not primary or tag.get('hreflang') not in PRIMARY | {'x-default'}:
-                tag.decompose()
-    tags = {'robots': 'index,follow,max-image-preview:large' if primary else 'noindex,follow',
+        elif 'alternate' in tag.get('rel', []) and tag.get('hreflang'):
+            tag.decompose()
+    routes = soup.find('script', id='locale-routes')
+    if routes:
+        config = json.loads(routes.string)
+        for item in config['locales']:
+            soup.head.append(soup.new_tag('link', rel='alternate', hreflang=item['code'], href=urljoin(SITE, item['url'])))
+        source = next((item['url'] for item in config['locales'] if item['code'] == 'zh-CN'), None)
+        if source:
+            soup.head.append(soup.new_tag('link', rel='alternate', hreflang='x-default', href=urljoin(SITE, source)))
+    tags = {'robots': 'index,follow,max-image-preview:large',
             'og:type': 'website', 'og:title': title, 'og:description': description,
             'og:url': canonical, 'og:site_name': 'CaptionMeta', 'og:image': SITE + '/assets/social-card.jpg',
             'og:image:width': '1200', 'og:image:height': '630', 'og:image:alt': 'CaptionMeta photo metadata editor',
@@ -287,24 +294,15 @@ def transform(path, rel, locale_data, version):
         replace_contents(main, f'<h1>{esc(c["privacyTitle"] if primary else heading)}</h1><p>{esc(c["privacyIntro"])}</p><a class="primary-action" href="{POLICY}">{esc(c["privacyAction"])}</a><p>{esc(c["privacyMore"])}</p><p><a href="{PLAY}">Google Play · Data safety</a></p><p><a href="mailto:wukuiqing@gmail.com">wukuiqing@gmail.com</a></p>')
         if primary:
             title, description = c['privacyTitle'] + ' | CaptionMeta', c['privacyIntro']
-    # 预览翻译不进入索引，也不作为已审核页面的 hreflang 目标。
-    if not primary:
-        notice = soup.new_tag('aside', attrs={'class': 'translation-notice', 'role': 'note'})
-        notices = {'ja-JP':'翻訳プレビューです。内容は英語版または中国語版でご確認ください。', 'ko-KR':'번역 미리보기입니다. 자세한 내용은 영어 또는 중국어 페이지를 확인하세요.', 'de-DE':'Übersetzungsvorschau. Bitte prüfen Sie die Angaben auf Englisch oder Chinesisch.', 'fr-FR':'Aperçu de traduction. Consultez les informations en anglais ou en chinois.', 'es-419':'Vista previa de traducción. Consulta la información en inglés o chino.', 'pt-PT':'Pré-visualização da tradução. Consulte as informações em inglês ou chinês.', 'it-IT':'Anteprima della traduzione. Consulta le informazioni in inglese o cinese.', 'ru-RU':'Предварительный перевод. Сверьте сведения с английской или китайской версией.', 'ar':'معاينة للترجمة. يُرجى مراجعة المعلومات بالإنجليزية أو الصينية.'}
-        notice.string = notices[locale] + ' '
-        a = soup.new_tag('a', href='/en-US/'); a.string='English'; notice.append(a)
-        main.insert_before(notice)
     if config:
         for item in config['locales']:
             item['url'] = urlsplit(item['url']).path
-            if Path(item['url']).name in {'about','support','privacy'}:
-                item['url'] += '.html'
         config_tag.string = json.dumps(config, ensure_ascii=False)
-    # 让标准静态预览与 Pages 均可导航；canonical 仍保持已上线的干净 URL。
+    # 站内链接使用 Pages 的规范 URL，避免发现旧 .html 重定向地址。
     for anchor in soup.select('a[href]'):
         url = urlsplit(anchor['href'])
-        if not url.scheme and not url.netloc and Path(url.path).name in {'about','support','privacy'}:
-            anchor['href'] = url.path + '.html' + ('?'+url.query if url.query else '') + ('#'+url.fragment if url.fragment else '')
+        if not url.scheme and not url.netloc and Path(url.path).name in {'about.html','support.html','privacy.html'}:
+            anchor['href'] = url.path[:-5] + ('?'+url.query if url.query else '') + ('#'+url.fragment if url.fragment else '')
     # 折叠菜单在无脚本时仍显示，键盘可操作。
     header = soup.select_one('header.site-header')
     if header and header.nav:
@@ -353,7 +351,7 @@ def transform(path, rel, locale_data, version):
     stylesheet = soup.new_tag('link', rel='stylesheet', href=prefix+'assets/refinements.css')
     soup.head.append(stylesheet)
     path.write_text(str(soup), encoding='utf-8')
-    return primary
+    return True
 
 
 def worker(paths):
@@ -433,7 +431,7 @@ def build():
         ns='http://www.sitemaps.org/schemas/sitemap/0.9'; ET.register_namespace('',ns)
         sitemap=ET.Element('{'+ns+'}urlset')
         for url in sorted(indexed):
-            entry=ET.SubElement(sitemap,'{'+ns+'}url');ET.SubElement(entry,'{'+ns+'}loc').text=url;ET.SubElement(entry,'{'+ns+'}lastmod').text=DAY
+            entry=ET.SubElement(sitemap,'{'+ns+'}url');ET.SubElement(entry,'{'+ns+'}loc').text=url
         ET.ElementTree(sitemap).write(stage/'sitemap.xml',encoding='utf-8',xml_declaration=True)
         # Video sitemap supplies discoverable metadata without inventing an unknown
         # first-publication date (required by Google's VideoObject rich results).

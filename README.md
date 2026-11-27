@@ -7,10 +7,10 @@
 ```powershell
 python -m pip install -r app-launch-system/requirements.txt
 python -B app-launch-system/scripts/launch.py build-site
-python -B -m http.server 8000 --bind 127.0.0.1 --directory public
+npx wrangler pages dev public --ip 127.0.0.1 --port 8000
 ```
 
-打开 http://127.0.0.1:8000/ 。`wrangler.toml` 的 Pages 输出目录已设置为 `public`。当前使用**预构建静态文件随 Git 提交**的方式，兼容 Cloudflare 现有的空构建命令：Cloudflare 拉取仓库后直接发布 `public`，无需安装 Python 或修改后台设置。每次更新源文件后，在本地运行上述构建命令，并将 `public` 与源文件一起提交。Git push 触发自动部署；部署成功后线上才更新。
+打开 http://127.0.0.1:8000/ 。使用 Pages 预览以支持不带 `.html` 的规范地址；Python 自带静态服务器不支持这些地址。`wrangler.toml` 的 Pages 输出目录已设置为 `public`。当前使用**预构建静态文件随 Git 提交**的方式，兼容 Cloudflare 现有的空构建命令：Cloudflare 拉取仓库后直接发布 `public`，无需安装 Python 或修改后台设置。每次更新源文件后，在本地运行上述构建命令，并将 `public` 与源文件一起提交。Git push 触发自动部署；部署成功后线上才更新。
 
 ## 内容与素材
 
@@ -22,7 +22,7 @@ python -B -m http.server 8000 --bind 127.0.0.1 --directory public
 - `.site-audit/`：公开文件清单、资源来源、生成哈希、审计和验证记录；不进入 `public`。
 - `site/public-manifest.json`：随预构建文件提交的归属哈希，支持新克隆仓库重新构建，同时保留人工修改保护；不发布到网站。
 
-公开页面保留 11 种语言路由。中文与英文进入 sitemap；其余九种未经人工审核的翻译提供明确预览提示，使用 `noindex,follow`，不作为已审核页面的 hreflang 目标。审核后应同时更新页面状态、语言提示、hreflang 和 sitemap，而不是只删除提示。
+公开页面保留 11 种语言路由，并提供规范地址、语言关联和 sitemap。允许索引不代表翻译已经审核；应逐语言核对内容、产品功能和政策说明，并在审核后更新页面状态。
 
 隐私页直接链接 App 当前使用的正式隐私政策，不从依赖清单推导法律承诺。广告、应用内购买、文件格式差异和清理限制均在用户相关的位置说明。演示照片与署名不是客户案例。
 
