@@ -124,8 +124,8 @@ def render_home(c, locale, locale_data, links, prefix):
       <figure class="hero-media product-cover"><a class="screen-zoom" href="{prefix}assets/product-cover.webp" aria-label="{'放大产品封面' if zh else 'Enlarge the product cover'}"><img src="{prefix}assets/product-cover.webp" alt="{'CaptionMeta 产品封面：市场照片与真实英文界面中保存的说明、版权、署名和关键词。' if zh else 'CaptionMeta product cover: a market photo alongside saved captions, copyright, credits and keywords in the actual English app.'}" width="1440" height="1200" loading="eager" decoding="async"></a><figcaption>{'真实照片与英文应用界面 · 演示数据 · 点击放大' if zh else 'Actual photo and English app interface · Demo data · Select to enlarge'}</figcaption></figure>
     </section>
     <section class="workflow compact-workflow" aria-label="{esc(c['workflowTitle'])}"><ol>{''.join('<li>'+esc(s)+'</li>' for s in (['选择照片', '填写或应用预设', '保存并检查结果', '分享或交付'] if zh else ['Choose photos', 'Fill fields or apply a preset', 'Save and check the result', 'Share or deliver']))}</ol></section>
-    <section id="features" class="content-band showcase-band"><div id="screenshots" class="section-heading"><h2>{esc(c['featuresTitle'])}</h2><p>{esc(c['screensIntro'])}</p></div><div class="showcase-grid">{cards}</div><p class="delivery-note"><a href="{esc(links['photo-delivery'])}">{'需要发送到自己的服务器？了解照片交付队列。' if zh else 'Sending to your own server? Explore the photo delivery queue.'}</a></p></section>
     <section id="walkthrough" class="walkthrough"><div class="walkthrough-copy"><h2>{esc(c['videoTitle'])}</h2><p>{esc(c['videoCopy'])}</p><a class="secondary-action" href="{watch_path(locale)}">{esc(c['secondary'])}</a></div><a class="demo-preview" href="{watch_path(locale)}" aria-label="{esc(c['videoLabel'])}"><img src="{prefix}assets/video-poster.webp" width="540" height="960" alt="{esc(c['videoLabel'])}" loading="lazy"><span aria-hidden="true">▶ 0:29</span></a></section>
+    <section id="features" class="content-band showcase-band"><div id="screenshots" class="section-heading"><h2>{esc(c['featuresTitle'])}</h2><p>{esc(c['screensIntro'])}</p></div><div class="showcase-grid">{cards}</div><p class="delivery-note"><a href="{esc(links['photo-delivery'])}">{'需要发送到自己的服务器？了解照片交付队列。' if zh else 'Sending to your own server? Explore the photo delivery queue.'}</a></p></section>
     <section class="site-faq"><h2>{esc(c['faqTitle'])}</h2>{faq}</section>
     <section class="closing"><h2>{esc(c['closing'])}</h2>{action(c)}{store_details(c)}</section>'''
 
@@ -235,21 +235,77 @@ def transform(path, rel, locale_data, version):
         replace_contents(main, render_home(c, locale, base, links, prefix))
         title, description = c['title'], c['description']
     elif home:
-        media = soup.select_one('.hero-media')
+        zoom = {'ja-JP':'画面を拡大','ko-KR':'화면 확대','de-DE':'Ansicht vergrößern','fr-FR':'Agrandir l’écran','es-419':'Ampliar pantalla','pt-PT':'Ampliar ecrã','it-IT':'Ingrandisci schermata','ru-RU':'Увеличить экран','ar':'تكبير الشاشة'}[locale]
+        more = {'ja-JP':'機能を見る','ko-KR':'기능 살펴보기','de-DE':'Funktion ansehen','fr-FR':'Voir la fonctionnalité','es-419':'Ver función','pt-PT':'Ver funcionalidade','it-IT':'Scopri la funzione','ru-RU':'Подробнее о функции','ar':'عرض الميزة'}[locale]
+        demo = {
+            'ja-JP':('29秒の一括編集デモ','英語のデモを見る','操作画面と字幕は英語です。'),
+            'ko-KR':('29초 일괄 편집 데모','영어 데모 보기','화면과 자막은 영어로 제공됩니다.'),
+            'de-DE':('29 Sekunden Stapelbearbeitung','Demo auf Englisch ansehen','Oberfläche und Untertitel sind auf Englisch.'),
+            'fr-FR':('Démo de modification par lot en 29 secondes','Voir la démo en anglais','L’interface et les sous-titres sont en anglais.'),
+            'es-419':('Demostración de edición por lotes en 29 segundos','Ver demostración en inglés','La interfaz y los subtítulos están en inglés.'),
+            'pt-PT':('Demonstração de edição em lote em 29 segundos','Ver demonstração em inglês','A interface e as legendas estão em inglês.'),
+            'it-IT':('Demo di modifica in batch in 29 secondi','Guarda la demo in inglese','L’interfaccia e i sottotitoli sono in inglese.'),
+            'ru-RU':('Пакетное редактирование за 29 секунд','Смотреть демонстрацию на английском','Интерфейс и субтитры на английском языке.'),
+            'ar':('عرض تحرير الدفعات في 29 ثانية','شاهد العرض بالإنجليزية','الواجهة والترجمة بالإنجليزية.')
+        }[locale]
+        hero = soup.select_one('main > .hero')
+        media = hero.select_one('.hero-media') if hero else None
+        old_gallery = soup.select_one('.screenshot-band')
+        screenshot_title = old_gallery.select_one('h2').get_text(' ', strip=True) if old_gallery and old_gallery.select_one('h2') else title
         if media:
-            replace_contents(media, image('batch-editor.webp', base['home']['category'], prefix, True))
-        shot_list = soup.select_one('.screenshot-list')
-        if shot_list:
-            replace_contents(shot_list, ''.join(f'<figure>{image(name, base["home"]["category"], prefix)}</figure>' for name in ['batch-editor.webp', 'presets.webp', 'metadata-result.webp']))
-        for band in ['.screenshot-band', '.content-band']:
-            intro = soup.select_one(band + ' .section-heading p')
-            if intro:
-                intro.decompose()
-        close_p = soup.select_one('.closing p')
-        if close_p:
-            close_p.decompose()
-        if not soup.select_one('.hero-copy .primary-action'):
-            soup.select_one('.hero-copy').append(fragment(action(c)))
+            replace_contents(media, f'<a class="screen-zoom" href="{prefix}assets/screenshots/batch-editor.webp" aria-label="{esc(zoom)}"><img src="{prefix}assets/screenshots/batch-editor.webp" alt="{esc(screenshot_title)}" width="540" height="482" loading="eager" decoding="async"><span>{esc(zoom)}</span></a><figcaption>{esc(screenshot_title)}</figcaption>')
+        if hero:
+            hero['class'] = list(set(hero.get('class', []) + ['home-hero']))
+            hero_copy = hero.select_one('.hero-copy')
+            badge = hero_copy.select_one('.primary-action, .google-play-action') if hero_copy else None
+            if badge:
+                actions = soup.new_tag('div', attrs={'class':'hero-actions'})
+                badge.replace_with(actions)
+                actions.append(badge)
+                watch = soup.new_tag('a', href=watch_path('en-US'), attrs={'class':'secondary-action'})
+                watch.string = demo[1]
+                actions.append(watch)
+        if old_gallery:
+            old_gallery.decompose()
+        feature_section = soup.select_one('main > #features')
+        feature_articles = feature_section.select('.feature-list > article') if feature_section else []
+        if feature_section:
+            feature_section['class'] = list(set(feature_section.get('class', []) + ['showcase-band']))
+            grid = feature_section.select_one('.feature-list')
+            if grid:
+                grid['class'] = ['showcase-grid']
+            feature_order = ('metadata-editor', 'privacy-cleanup', 'batch-presets', 'photo-delivery')
+            for article, key in zip(feature_articles, feature_order):
+                heading = article.find('h3')
+                label = heading.get_text(' ', strip=True) if heading else screenshot_title
+                copy = soup.new_tag('div', attrs={'class':'showcase-copy'})
+                for child in list(article.contents):
+                    copy.append(child.extract())
+                feature_link = copy.select_one('.feature-link')
+                if feature_link:
+                    feature_link.clear()
+                    feature_link.string = more
+                article.clear()
+                article['class'] = ['showcase-card']
+                article.append(copy)
+                figure = soup.new_tag('figure')
+                shot = GUIDES[key]['image']
+                anchor = soup.new_tag('a', href=prefix + 'assets/screenshots/' + shot, attrs={'class':'screen-zoom','aria-label':zoom})
+                anchor.append(fragment(image(shot, label, prefix)).img)
+                span = soup.new_tag('span'); span.string = zoom; anchor.append(span)
+                figure.append(anchor)
+                caption = soup.new_tag('figcaption'); caption.string = label; figure.append(caption)
+                article.append(figure)
+        workflow = soup.select_one('main > .workflow')
+        if workflow:
+            workflow['class'] = list(set(workflow.get('class', []) + ['compact-workflow']))
+            if feature_section:
+                feature_section.insert_before(workflow)
+        watch_url = watch_path('en-US')
+        video_markup = f'''<section id="walkthrough" class="walkthrough localized-walkthrough"><div class="walkthrough-copy"><h2>{esc(demo[0])}</h2><p>{esc(demo[2])}</p><a class="secondary-action" href="{watch_url}">{esc(demo[1])}</a></div><a class="demo-preview" href="{watch_url}" aria-label="{esc(demo[1])}"><img src="{prefix}assets/video-poster.webp" width="540" height="960" alt="{esc(demo[0])}" loading="lazy"><span aria-hidden="true">&#9654; 0:29</span></a></section>'''
+        video = fragment(video_markup).section
+        if feature_section:
+            feature_section.insert_before(video)
     if feature:
         for evidence in soup.select('.feature-evidence'):
             evidence.decompose()
