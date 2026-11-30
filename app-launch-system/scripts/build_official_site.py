@@ -24,6 +24,29 @@ SITE = 'https://iptc.pages.dev'
 PLAY = 'https://play.google.com/store/apps/details?id=com.wkq.caption'
 POLICY = 'https://wukuiqing49.github.io/agreement/cm_privacy_policy.html'
 PRIMARY = {'zh-CN', 'en-US'}
+LOCALIZED_PAGE_COPY = {
+    'ja-JP': {'screens':'アプリの実際の画面を、デモ用の写真と情報で表示しています。画像を選ぶと拡大できます。','feature':'機能を見る','guides':'CaptionMetaの機能ガイド','intro':'現在のアプリで確認できる機能に基づく、実用的な使い方と注意点です。','articles':'機能別の記事','articlesIntro':'目的の作業から、各機能を一連の流れで確認できます。','read':'記事を読む','guide':'機能ガイド','tutorial':'使い方','contents':'目次','related':'関連機能','all':'記事一覧を見る','breadcrumb':'パンくずリスト','published':'公開日','author':'提供元','overview':'ガイドの概要','difficulty':'難易度','easy':'初級','steps':'手順','requirements':'必要なもの','android':'Android端末と処理するファイル','before':'始める前に','result':'結果を確認','limits':'注意点','what':'この機能でできること','workflow':'作業の流れ','review':'書き出し前の確認事項','title':'CaptionMetaの{name}でできること','privacy':'写真、メタデータ、権限、連携サービスの取り扱いについて、CaptionMetaの公式プライバシーポリシーをご確認ください。','privacyAction':'公式プライバシーポリシーを読む','privacyMore':'Google Playでも開発者のデータセーフティ情報を確認できます。データに関する質問や削除依頼はサポート窓口にお問い合わせください。'},
+    'ko-KR': {'screens':'데모 사진과 정보가 포함된 실제 앱 화면입니다. 이미지를 선택하면 확대됩니다.','feature':'기능 보기','guides':'CaptionMeta 기능 가이드','intro':'현재 앱에서 확인된 기능을 바탕으로 실제 사용 방법과 주의사항을 안내합니다.','articles':'기능별 가이드','articlesIntro':'작업을 선택하고 각 도구를 전체 흐름에서 확인하세요.','read':'가이드 읽기','guide':'기능 가이드','tutorial':'사용 방법','contents':'목차','related':'관련 기능','all':'전체 가이드 보기','breadcrumb':'이동 경로','published':'게시일','author':'제공자','overview':'가이드 개요','difficulty':'난이도','easy':'초급','steps':'단계','requirements':'준비물','android':'Android 기기 및 처리할 파일','before':'시작하기 전에','result':'결과 확인','limits':'유의사항','what':'이 기능으로 할 수 있는 작업','workflow':'작업 흐름에서의 위치','review':'내보내기 전 확인 사항','title':'CaptionMeta에서 {name} 기능 살펴보기','privacy':'사진, 메타데이터, 권한 및 연동 서비스의 처리 방식은 CaptionMeta 공식 개인정보 처리방침에서 확인하세요.','privacyAction':'공식 개인정보 처리방침 읽기','privacyMore':'Google Play에서 개발자의 데이터 보안 정보도 확인할 수 있습니다. 데이터 관련 문의나 삭제 요청은 지원 이메일로 연락하세요.'},
+    'de-DE': {'screens':'Echte App-Ansichten mit Demo-Fotos und Beispieldaten. Wählen Sie ein Bild zum Vergrößern.','feature':'Funktion ansehen','guides':'CaptionMeta Funktionsleitfäden','intro':'Praktische Abläufe und Hinweise zu Funktionen, die in der aktuellen App bestätigt wurden.','articles':'Beiträge zu den Funktionen','articlesIntro':'Wählen Sie eine Aufgabe und sehen Sie, wie die Werkzeuge in den Ablauf passen.','read':'Beitrag lesen','guide':'Funktionsleitfaden','tutorial':'Anleitung','contents':'Auf dieser Seite','related':'Verwandte Funktionen','all':'Alle Beiträge ansehen','breadcrumb':'Brotkrumennavigation','published':'Veröffentlicht','author':'Herausgeber','overview':'Anleitungsübersicht','difficulty':'Schwierigkeitsgrad','easy':'Einfach','steps':'Schritte','requirements':'Voraussetzungen','android':'Android-Gerät und zu verarbeitende Dateien','before':'Bevor Sie beginnen','result':'Ergebnis prüfen','limits':'Hinweise','what':'Das können Sie mit dieser Funktion tun','workflow':'Einordnung in den Arbeitsablauf','review':'Vor dem Export prüfen','title':'Was {name} in CaptionMeta bietet','privacy':'Informationen zur Verarbeitung von Fotos, Metadaten, Berechtigungen und integrierten Diensten finden Sie in der offiziellen Datenschutzerklärung von CaptionMeta.','privacyAction':'Offizielle Datenschutzerklärung lesen','privacyMore':'Die Datensicherheitserklärung des Entwicklers finden Sie auch bei Google Play. Bei Fragen zu Daten oder Löschanfragen wenden Sie sich bitte an den Support.'},
+    'fr-FR': {'screens':'Captures réelles de l’application avec des photos et des données de démonstration. Sélectionnez une image pour l’agrandir.','feature':'Voir la fonctionnalité','guides':'Guides des fonctionnalités de CaptionMeta','intro':'Des méthodes pratiques et des précautions fondées sur les fonctions vérifiées dans l’application actuelle.','articles':'Articles sur les fonctionnalités','articlesIntro':'Choisissez une tâche pour voir comment chaque outil s’intègre au processus.','read':'Lire l’article','guide':'Guide de fonctionnalité','tutorial':'Tutoriel','contents':'Dans cette page','related':'Fonctionnalités associées','all':'Voir tous les articles','breadcrumb':'Fil d’Ariane','published':'Publié le','author':'Éditeur','overview':'Aperçu du tutoriel','difficulty':'Difficulté','easy':'Débutant','steps':'Étapes','requirements':'Prérequis','android':'Appareil Android et fichiers à traiter','before':'Avant de commencer','result':'Vérifier le résultat','limits':'Points à retenir','what':'Ce que permet cette fonctionnalité','workflow':'Place dans le processus','review':'À vérifier avant l’exportation','title':'Ce que {name} permet dans CaptionMeta','privacy':'Consultez la politique de confidentialité officielle de CaptionMeta pour en savoir plus sur le traitement des photos, des métadonnées, des autorisations et des services intégrés.','privacyAction':'Lire la politique de confidentialité officielle','privacyMore':'La déclaration de sécurité des données du développeur est également disponible sur Google Play. Pour toute question ou demande de suppression, contactez l’assistance.'},
+    'es-419': {'screens':'Capturas reales de la aplicación con fotos y datos de demostración. Selecciona una imagen para ampliarla.','feature':'Ver función','guides':'Guías de funciones de CaptionMeta','intro':'Guías prácticas basadas en las funciones verificadas en la versión actual de la aplicación.','articles':'Artículos sobre funciones','articlesIntro':'Elige una tarea y descubre cómo integrar cada herramienta en el flujo de trabajo.','read':'Leer artículo','guide':'Guía de funciones','tutorial':'Tutorial','contents':'En esta página','related':'Funciones relacionadas','all':'Ver todos los artículos','breadcrumb':'Ruta de navegación','published':'Publicado','author':'Editor','overview':'Resumen del tutorial','difficulty':'Dificultad','easy':'Principiante','steps':'Pasos','requirements':'Requisitos','android':'Dispositivo Android y archivos que procesar','before':'Antes de empezar','result':'Revisa el resultado','limits':'Limitaciones','what':'Qué puedes hacer con esta función','workflow':'Cómo encaja en el flujo de trabajo','review':'Qué revisar antes de exportar','title':'Qué puedes hacer con {name} en CaptionMeta','privacy':'Consulta la política de privacidad oficial de CaptionMeta para conocer el tratamiento de fotos, metadatos, permisos y servicios integrados.','privacyAction':'Leer la política de privacidad oficial','privacyMore':'Google Play también ofrece la declaración de seguridad de datos del desarrollador. Para consultas o solicitudes de eliminación, contacta al equipo de soporte.'},
+    'pt-PT': {'screens':'Capturas reais da aplicação com fotografias e dados de demonstração. Selecione uma imagem para ampliar.','feature':'Ver funcionalidade','guides':'Guias de funcionalidades do CaptionMeta','intro':'Guias práticos baseados nas funcionalidades confirmadas na aplicação atual.','articles':'Artigos sobre funcionalidades','articlesIntro':'Escolha uma tarefa e veja como cada ferramenta se integra no fluxo de trabalho.','read':'Ler artigo','guide':'Guia de funcionalidade','tutorial':'Tutorial','contents':'Nesta página','related':'Funcionalidades relacionadas','all':'Ver todos os artigos','breadcrumb':'Navegação estrutural','published':'Publicado','author':'Editor','overview':'Resumo do tutorial','difficulty':'Dificuldade','easy':'Iniciante','steps':'Passos','requirements':'Requisitos','android':'Dispositivo Android e ficheiros a processar','before':'Antes de começar','result':'Verificar o resultado','limits':'Limitações','what':'O que pode fazer com esta funcionalidade','workflow':'Integração no fluxo de trabalho','review':'O que verificar antes de exportar','title':'O que pode fazer com {name} no CaptionMeta','privacy':'Consulte a política de privacidade oficial do CaptionMeta para saber como são tratados fotografias, metadados, permissões e serviços integrados.','privacyAction':'Ler a política de privacidade oficial','privacyMore':'A declaração de segurança dos dados do programador também está disponível no Google Play. Para questões sobre dados ou pedidos de eliminação, contacte o suporte.'},
+    'it-IT': {'screens':'Schermate reali dell’app con foto e dati dimostrativi. Seleziona un’immagine per ingrandirla.','feature':'Scopri la funzione','guides':'Guide alle funzioni di CaptionMeta','intro':'Guide pratiche basate sulle funzioni verificate nell’app attuale.','articles':'Guide alle funzioni','articlesIntro':'Scegli un’attività e scopri come integrare ogni strumento nel flusso di lavoro.','read':'Leggi l’articolo','guide':'Guida alla funzione','tutorial':'Tutorial','contents':'In questa pagina','related':'Funzioni correlate','all':'Vedi tutti gli articoli','breadcrumb':'Percorso di navigazione','published':'Pubblicato','author':'Editore','overview':'Panoramica del tutorial','difficulty':'Difficoltà','easy':'Principiante','steps':'Passaggi','requirements':'Requisiti','android':'Dispositivo Android e file da elaborare','before':'Prima di iniziare','result':'Verifica il risultato','limits':'Limitazioni','what':'Cosa puoi fare con questa funzione','workflow':'Come si integra nel flusso di lavoro','review':'Controlli prima dell’esportazione','title':'Cosa puoi fare con {name} in CaptionMeta','privacy':'Consulta l’informativa sulla privacy ufficiale di CaptionMeta per informazioni sul trattamento di foto, metadati, autorizzazioni e servizi integrati.','privacyAction':'Leggi l’informativa sulla privacy ufficiale','privacyMore':'Su Google Play è disponibile anche la dichiarazione sulla sicurezza dei dati dello sviluppatore. Per domande o richieste di cancellazione, contatta l’assistenza.'},
+    'ru-RU': {'screens':'Реальные экраны приложения с демонстрационными фотографиями и данными. Нажмите на изображение, чтобы увеличить его.','feature':'Подробнее о функции','guides':'Руководства по функциям CaptionMeta','intro':'Практические инструкции и ограничения для функций, проверенных в текущей версии приложения.','articles':'Статьи о функциях','articlesIntro':'Выберите задачу и узнайте, как встроить инструмент в общий процесс.','read':'Читать статью','guide':'Руководство по функции','tutorial':'Инструкция','contents':'Содержание страницы','related':'Связанные функции','all':'Все статьи','breadcrumb':'Навигационная цепочка','published':'Опубликовано','author':'Издатель','overview':'Обзор инструкции','difficulty':'Сложность','easy':'Начальный','steps':'Шаги','requirements':'Требования','android':'Устройство Android и файлы для обработки','before':'Перед началом','result':'Проверьте результат','limits':'Ограничения','what':'Что можно делать с этой функцией','workflow':'Место в рабочем процессе','review':'Что проверить перед экспортом','title':'Возможности функции «{name}» в CaptionMeta','privacy':'Официальная политика конфиденциальности CaptionMeta описывает обработку фотографий, метаданных, разрешений и встроенных сервисов.','privacyAction':'Читать официальную политику конфиденциальности','privacyMore':'Декларация разработчика о безопасности данных также доступна в Google Play. По вопросам обработки данных и запросам на удаление обратитесь в поддержку.'},
+    'ar': {'screens':'لقطات حقيقية من التطبيق مع صور وبيانات تجريبية. اختر صورة لتكبيرها.','feature':'عرض الميزة','guides':'أدلة ميزات CaptionMeta','intro':'إرشادات عملية وقيود تستند إلى الميزات التي تم التحقق منها في التطبيق الحالي.','articles':'مقالات الميزات','articlesIntro':'اختر مهمة لمعرفة كيفية استخدام كل أداة ضمن سير العمل.','read':'اقرأ المقال','guide':'دليل الميزة','tutorial':'شرح الاستخدام','contents':'محتويات الصفحة','related':'ميزات ذات صلة','all':'عرض جميع المقالات','breadcrumb':'مسار التنقل','published':'تاريخ النشر','author':'الناشر','overview':'نظرة عامة على الشرح','difficulty':'مستوى الصعوبة','easy':'مبتدئ','steps':'الخطوات','requirements':'المتطلبات','android':'جهاز Android والملفات المطلوب معالجتها','before':'قبل البدء','result':'تحقق من النتيجة','limits':'ما يجب مراعاته','what':'ما تتيحه هذه الميزة','workflow':'مكانها ضمن سير العمل','review':'ما يجب التحقق منه قبل التصدير','title':'ما الذي تتيحه ميزة {name} في CaptionMeta','privacy':'راجع سياسة الخصوصية الرسمية في CaptionMeta لمعرفة كيفية التعامل مع الصور والبيانات الوصفية والأذونات والخدمات المدمجة.','privacyAction':'قراءة سياسة الخصوصية الرسمية','privacyMore':'يتوفر أيضًا بيان أمان البيانات الخاص بالمطوّر على Google Play. للاستفسار عن البيانات أو طلب حذفها، تواصل مع الدعم.'}
+}
+LOCALIZED_ORG_COPY = {
+    'ja-JP': ('CaptionMetaの会社情報','会社情報、連絡先、公開情報。','会社情報','会社について','公開情報','法人名','開発者名','公式サイト','連絡先メールアドレス','登録住所','お問い合わせ','製品サポート、プライバシーに関するご相談、業務上のお問い合わせは、公開メールアドレスまでご連絡ください。','メールを送信'),
+    'ko-KR': ('CaptionMeta 회사 정보','회사 정보, 연락처 및 공개 정보.','회사 정보','회사 소개','공개 정보','법인명','개발자 이름','공식 웹사이트','문의 이메일','등록 주소','문의하기','제품 지원, 개인정보 관련 문의 또는 비즈니스 문의는 공개 이메일 주소로 연락해 주세요.','이메일 보내기'),
+    'de-DE': ('Unternehmensinformationen zu CaptionMeta','Unternehmen, Kontakt und öffentliche Angaben.','Unternehmen','Über das Unternehmen','Öffentliche Angaben','Rechtlicher Name','Entwicklername','Offizielle Website','Kontakt-E-Mail','Geschäftsanschrift','Kontakt','Bei Fragen zum Produkt, Datenschutz oder geschäftlichen Anliegen erreichen Sie uns über die öffentliche E-Mail-Adresse.','E-Mail senden'),
+    'fr-FR': ('Informations sur CaptionMeta','Société, coordonnées et informations publiques.','Société','À propos de la société','Informations publiques','Raison sociale','Nom du développeur','Site officiel','Adresse e-mail','Adresse enregistrée','Contact','Pour toute demande d’assistance, question relative à la confidentialité ou demande professionnelle, contactez-nous à l’adresse e-mail publique.','Envoyer un e-mail'),
+    'es-419': ('Información de CaptionMeta','Información de la empresa, contacto y datos públicos.','Empresa','Acerca de la empresa','Información pública','Nombre legal','Nombre del desarrollador','Sitio web oficial','Correo de contacto','Domicilio registrado','Contacto','Para recibir asistencia, resolver dudas de privacidad o realizar consultas comerciales, escríbenos al correo público.','Enviar correo'),
+    'pt-PT': ('Informações sobre a CaptionMeta','Informações da empresa, contactos e dados públicos.','Empresa','Sobre a empresa','Informações públicas','Nome legal','Nome do programador','Site oficial','E-mail de contacto','Morada registada','Contacto','Para obter apoio, esclarecer questões de privacidade ou tratar de assuntos comerciais, contacte-nos através do e-mail público.','Enviar e-mail'),
+    'it-IT': ('Informazioni su CaptionMeta','Informazioni aziendali, contatti e dati pubblici.','Azienda','Informazioni sull’azienda','Informazioni pubbliche','Ragione sociale','Nome sviluppatore','Sito ufficiale','E-mail di contatto','Indirizzo registrato','Contatti','Per assistenza sul prodotto, richieste sulla privacy o informazioni commerciali, contattaci all’indirizzo e-mail pubblico.','Invia e-mail'),
+    'ru-RU': ('Информация о CaptionMeta','Сведения о компании, контакты и открытая информация.','Компания','О компании','Открытая информация','Юридическое название','Имя разработчика','Официальный сайт','Электронная почта','Юридический адрес','Контакты','По вопросам поддержки, конфиденциальности или сотрудничества напишите нам на общедоступный адрес электронной почты.','Написать письмо'),
+    'ar': ('معلومات عن CaptionMeta','معلومات الشركة وبيانات الاتصال والمعلومات العامة.','الشركة','نبذة عن الشركة','معلومات عامة','الاسم القانوني','اسم المطوّر','الموقع الرسمي','البريد الإلكتروني للتواصل','العنوان المسجل','التواصل','للدعم أو الاستفسارات المتعلقة بالخصوصية أو الأعمال، تواصل معنا عبر البريد الإلكتروني العام.','إرسال بريد إلكتروني')
+}
+LOCALIZED_MENU_LABEL = {'ja-JP':'メニュー','ko-KR':'메뉴','de-DE':'Menü','fr-FR':'Menu','es-419':'Menú','pt-PT':'Menu','it-IT':'Menu','ru-RU':'Меню','ar':'القائمة'}
 DAY = '2026-11-12'
 AUDIT = ROOT / '.site-audit'
 VIDEO = '/assets/video/captionmeta-batch.mp4'
@@ -85,6 +108,80 @@ def fragment(markup):
 def replace_contents(tag, markup):
     tag.clear()
     tag.append(fragment(markup))
+
+
+def localize_blog(soup, locale):
+    copy = LOCALIZED_PAGE_COPY[locale]
+    labels = {
+        'Practical workflows, use cases, and limitations based on capabilities verified in the current app.': copy['intro'],
+        'Feature topics': copy['guide'], 'Feature articles': copy['articles'],
+        'Start with a task and see how each tool fits into a complete processing workflow.': copy['articlesIntro'],
+        'Read article': copy['read'], 'Read article →': copy['read'], 'Feature guide': copy['guide'], 'FEATURE GUIDE': copy['guide'],
+        'Tutorial': copy['tutorial'], 'On this page': copy['contents'], 'Related features': copy['related'],
+        'View all articles': copy['all'], 'Breadcrumb': copy['breadcrumb'], 'Published': copy['published'],
+        'Publisher': copy['author'], 'Tutorial overview': copy['overview'], 'Difficulty': copy['difficulty'],
+        'Beginner': copy['easy'], 'Steps': copy['steps'], 'Requirements': copy['requirements'],
+        'Android device and files to process': copy['android'], 'Before you begin': copy['before'],
+        'Review the result': copy['result'], 'What to keep in mind': copy['limits'],
+        'What this feature helps you do': copy['what'], 'Where it fits in the workflow': copy['workflow'],
+        'What to check before export': copy['review']
+    }
+    for node in list(soup.find_all(string=True)):
+        value = str(node).strip()
+        if value in labels:
+            node.replace_with(labels[value])
+        elif value.startswith('Publisher '):
+            node.replace_with(copy['author'] + ' ' + value[len('Publisher '):])
+    for tag in soup.find_all(attrs={'aria-label': True}):
+        if tag['aria-label'] in labels:
+            tag['aria-label'] = labels[tag['aria-label']]
+    title_suffix = ': what it does in CaptionMeta'
+    summary_suffix = ' Learn the exact problem, options, verified steps, and known limitations.'
+    for link in soup.select('a[href]'):
+        value = link.get_text(' ', strip=True)
+        if value.endswith(title_suffix):
+            link.string = copy['title'].format(name=value[:-len(title_suffix)])
+    for paragraph in soup.select('p'):
+        value = paragraph.get_text(' ', strip=True)
+        if value.endswith(summary_suffix):
+            paragraph.string = value[:-len(summary_suffix)]
+    h1 = soup.find('h1')
+    is_category = bool(h1 and h1.get_text(' ', strip=True) == 'CaptionMeta feature guides')
+    if is_category:
+        h1.string = copy['guides']
+        title = copy['guides'] + ' | CaptionMeta'
+        description = copy['intro']
+    elif h1 and h1.get_text(' ', strip=True).endswith(': what it does in CaptionMeta'):
+        name = h1.get_text(' ', strip=True)[:-len(': what it does in CaptionMeta')]
+        localized_title = copy['title'].format(name=name)
+        h1.string = localized_title
+        title = localized_title + ' | CaptionMeta'
+        opening = soup.select_one('.article-body p')
+        description = opening.get_text(' ', strip=True) if opening else localized_title
+    else:
+        title = soup.title.get_text(' ', strip=True)
+        description = soup.find('meta', attrs={'name':'description'}).get('content', '')
+    def rewrite_schema(value):
+        if isinstance(value, str):
+            if is_category and value == 'CaptionMeta feature guides':
+                return copy['guides']
+            if value.endswith(title_suffix):
+                return copy['title'].format(name=value[:-len(title_suffix)])
+            if value.endswith(summary_suffix):
+                return value[:-len(summary_suffix)]
+            if value == 'Practical workflows, use cases, and limitations based on capabilities verified in the current app.':
+                return copy['intro']
+        elif isinstance(value, list):
+            return [rewrite_schema(item) for item in value]
+        elif isinstance(value, dict):
+            return {key: rewrite_schema(item) for key, item in value.items()}
+        return value
+    for script in soup.select('script[type="application/ld+json"]'):
+        try:
+            script.string = json.dumps(rewrite_schema(json.loads(script.string or script.get_text())), ensure_ascii=False, separators=(',', ':'))
+        except (json.JSONDecodeError, TypeError):
+            pass
+    return title, description
 
 
 def action(c, prefix=''):
@@ -198,6 +295,12 @@ def transform(path, rel, locale_data, version):
     c = dict(COPY.get(locale, COPY['en-US']))
     c['version'] = ('当前版本 ' if locale == 'zh-CN' else 'Current version ') + version
     base = locale_data.get(locale, locale_data['en-US'])
+    localized_copy = LOCALIZED_PAGE_COPY.get(locale)
+    if localized_copy:
+        c['screensIntro'] = base['home'].get('screenshotsIntro', localized_copy['screens'])
+        c['privacyIntro'] = localized_copy['privacy']
+        c['privacyAction'] = localized_copy['privacyAction']
+        c['privacyMore'] = localized_copy['privacyMore']
     prefix = '../' * (len(Path(rel).parts) - 1)
     canonical_tag = soup.find('link', rel='canonical')
     if not canonical_tag:
@@ -344,6 +447,29 @@ def transform(path, rel, locale_data, version):
         answers = soup.select('main details p')
         if len(answers) >= 2:
             replace_contents(answers[1], f'<a href="{PLAY}">{esc(base["common"]["googlePlayCta"])}</a>')
+    if rel.endswith('about.html') and locale in LOCALIZED_ORG_COPY:
+        values = LOCALIZED_ORG_COPY[locale]
+        category = main.select_one('.category')
+        if category: category.string = values[2]
+        heading = main.find('h1')
+        if heading: heading.string = values[3]
+        intro = main.select_one('.company-intro')
+        if intro: intro.string = values[1]
+        sections = main.find_all('section')
+        if sections:
+            section_heading = sections[0].find('h2')
+            if section_heading: section_heading.string = values[4]
+            for term, text in zip(sections[0].select('dt'), values[5:10]):
+                term.string = text
+        if len(sections) > 1:
+            section_heading = sections[1].find('h2')
+            if section_heading: section_heading.string = values[10]
+            contact_copy = sections[1].find('p')
+            if contact_copy: contact_copy.string = values[11]
+            contact_link = sections[1].select_one('a.primary-action')
+            if contact_link: contact_link.string = values[12]
+        title = values[0] + ' | CaptionMeta'
+        description = values[1]
     if rel.endswith('privacy.html'):
         # 使用 App 中已发布的政策链接，不根据源码编写法律承诺。
         heading = soup.h1.get_text()
@@ -365,7 +491,7 @@ def transform(path, rel, locale_data, version):
         nav = header.nav
         nav['id'] = 'primary-navigation'
         button = soup.new_tag('button', attrs={'class':'nav-toggle', 'type':'button', 'aria-controls':'primary-navigation', 'aria-expanded':'false'})
-        button.string = '菜单' if locale == 'zh-CN' else 'Menu'
+        button.string = '菜单' if locale == 'zh-CN' else LOCALIZED_MENU_LABEL.get(locale, 'Menu')
         nav.insert_before(button)
     # 所有页面均加载统一交互，含视频失败状态、焦点与导航。
     if not soup.find('script', src=prefix + 'assets/app.js'):
@@ -403,6 +529,12 @@ def transform(path, rel, locale_data, version):
                         card_image['width'], card_image['height'] = str(width), str(height)
                     p = h3.parent.find('p', class_=None)
                     if p: p.string = GUIDES[key][locale]['intro']
+    if localized_copy:
+        for link in soup.select('a.feature-link'):
+            if link.get_text(' ', strip=True).startswith('Explore this feature'):
+                link.clear(); link.string = localized_copy['feature']
+        if rel.startswith('blog/'):
+            title, description = localize_blog(soup, locale)
     metadata(soup, locale, canonical, title, description, prefix, primary, version)
     stylesheet = soup.new_tag('link', rel='stylesheet', href=prefix+'assets/refinements.css')
     soup.head.append(stylesheet)

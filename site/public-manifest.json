@@ -30,49 +30,49 @@
     },
     {
       "path": "ar/about.html",
-      "sha256": "ab13d04827d1d4dcf0aee2f588e2e760f9be6f68122192fe149d080922cd57ea",
+      "sha256": "802ec557e8416c1062b2f356a6468b8174b2c1d1982ae3a8a1e65c1987354f2b",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/features/إعدادات-مسبقة-للدفعات/index.html",
-      "sha256": "e3253c6663e4ca1b83188cd3982aefa5064744b71ae057ff2a011e3b4f713efc",
+      "sha256": "18aea14245bffd1778e514124c6897c778b9ad747f372b7acd158482c27083f9",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/features/تحرير-iptc-وexif-وxmp/index.html",
-      "sha256": "b016349d3b73351d17832e0068f30ca5deb44bcc7f185e2b724ba6279c7c2c4c",
+      "sha256": "52c0e85f8d535e5f36302cce864482b2fa1a0089cb030fcaad159a777772d33d",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/features/تنظيف-البيانات-الوصفية-الخاصة/index.html",
-      "sha256": "9714435a068c9f01c24db0dbdc8653a66d1e9d63db0710cc9c594d27c69a044a",
+      "sha256": "286f1efcee1d7e03b7d44b692cc966bade8aa1155cf6e9c761167641bba453a0",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/features/قائمة-انتظار-تسليم-الصور/index.html",
-      "sha256": "40553c4fbf0e38a51ace7ffe0270353185889f65d724a54f4d42bace277b30f4",
+      "sha256": "2b0a2cc39a869c793d8ea42fa3f4c9f96fc5e9b7dae499b504ed5f4dd71be3c7",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/index.html",
-      "sha256": "2089610f6ea2d4240a591c863ee43548a9c85bc8f7c21ed55d662ab26556966d",
+      "sha256": "b90812b02d1b02eced0fa1a7c0ba52b973966b2edb293e3faa69e1d5978dc921",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/privacy.html",
-      "sha256": "859960dd8595c494a077bdf1368ec51d123a129aea70e9776521a5434b624f0a",
+      "sha256": "74e069b37bac5476603cb613055036289bbf1eea2c131ad3dc5947e0d74f99d0",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ar/support.html",
-      "sha256": "07eb0cab9286bbb9fb1d15e4d087da504fcc079226ca9927f9d63b5e7ed1b592",
+      "sha256": "b06c061394845a5d008e0dffd47c9a0824457cbbf1181ddbf72fd9fb65aaec5d",
       "owner": "generated",
       "featureIds": []
     },
@@ -216,31 +216,31 @@
     },
     {
       "path": "blog/ar/index.html",
-      "sha256": "476ff5ade08c8c41a6196043d1ba156f60bc75e933cdeedaf219fc494c3ffdcb",
+      "sha256": "c5f4d08576e5c445eb04e085d259d227d9b6dfcdc4591b1b261f3ba48abcb09a",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ar/إعدادات-مسبقة-للدفعات/index.html",
-      "sha256": "ecff34ece45792ea27518c973eea7cc939d8bef8468991575f411bc91b749369",
+      "sha256": "ec73a88edf6f115ea5f80843828eee75a329783760771eb26f04e225f8cfbc25",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ar/تحرير-iptc-وexif-وxmp/index.html",
-      "sha256": "6c6c4e27e032fc51bb52d13e425a6bf8f1776c405f5bad716986f032ea09f7fd",
+      "sha256": "64d8fd226722ddae0f81c08856875484ccc3fd8bcb421cb1170cfbd4aa569cec",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ar/تنظيف-البيانات-الوصفية-الخاصة/index.html",
-      "sha256": "f738e3dcf93d293fa0782a6fe35ea04d317cd99c9327976e9d33d5e010aa7310",
+      "sha256": "edda04601f49d91e3c3605fa7e22b522a92943453ab2075e988f5fe391c20751",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ar/قائمة-انتظار-تسليم-الصور/index.html",
-      "sha256": "8f9350f696a20ba98d17502a05d821be15a994d86d78d3774dd51492d1a60949",
+      "sha256": "0748b35e6f9b9781a45cdc3649ebbe4647190b4f8d246fd3f809899ec33de927",
       "owner": "generated",
       "featureIds": []
     },
@@ -252,31 +252,31 @@
     },
     {
       "path": "blog/de-DE/foto-übergabewarteschlange/index.html",
-      "sha256": "499412f84047475a0bd062d820486644451cb41d5dc782b11af7575b3746576a",
+      "sha256": "3ebebaee9a10d788c05df9bde240d97047e54cb5983a8ab1ca14fc6bd3b991cb",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/de-DE/index.html",
-      "sha256": "9a2cdfa83be5d10819a66262e1c8a741e9c984da8b86532c7c4a5756321ad628",
+      "sha256": "adaacc0267bb8a98ca152d135b45e96a3fae850e15da47c407996773281072ac",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/de-DE/iptc-exif-und-xmp-bearbeitung/index.html",
-      "sha256": "3afd2fce1d4e40ed1f31843385588f19029e71370dfc26bcb347849fb8be6552",
+      "sha256": "e839eda8fe3010ae808cc8c03d6622ab20baa6ccbc72b5223b5d477a924077f5",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/de-DE/private-metadaten-bereinigen/index.html",
-      "sha256": "ff4eb713306cd6c5cd2b09b7bffdf923e852c1e43c8213ca2f9be9e06596e28d",
+      "sha256": "4f30cb18bdb825e4ae78209bd78a6c08eebb55f6094b44663ed13766078721a7",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/de-DE/stapelvorlagen/index.html",
-      "sha256": "92c78f461c24ed159c0fb1149c8591cc23498eaafe06f3e0e44892acc44a7747",
+      "sha256": "6294284bb2e6bda0a8c73137cda7491e35fecb9e021e12ed80a82f533d533184",
       "owner": "generated",
       "featureIds": []
     },
@@ -312,61 +312,61 @@
     },
     {
       "path": "blog/es-419/ajustes-preestablecidos-por-lote/index.html",
-      "sha256": "03c0686fc8bb708448d3b048aedc92a9ae63f87ec40030a792248be1e55907eb",
+      "sha256": "48485571a08a8840fb8c02771cabe51670b24ec4e82432d029394e51682af9fe",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/es-419/cola-de-entrega-de-fotos/index.html",
-      "sha256": "fef236b64de45e4be4b0d3d3d4a8804ca0e771d79e97e4667acd3ae6034d0e5e",
+      "sha256": "5061701cd3e7cbd6169b949047d30eb43460d34cb1af6027789b04dc1c69f1bc",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/es-419/edición-iptc-exif-y-xmp/index.html",
-      "sha256": "fe25f285ebd5688df4f52b837f572656613131eed85466f391b3542b76e2bf2b",
+      "sha256": "e46d95231984b4f791bba53265399cf3a400d193e4fb2548c10d75ebac363958",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/es-419/index.html",
-      "sha256": "3140e16db02d580643cb8c90f16ddb8a91659b85316e265b3fc3f114224a658c",
+      "sha256": "0749b6f81b48a760074eb70613d81a89f2b16ed01401cf1264e2efc8d13e3241",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/es-419/limpieza-de-metadatos-privados/index.html",
-      "sha256": "b523e78722f26c0884b77bd83171d3e89681ed4e97d4cf1ec621c1a6e0ea90d5",
+      "sha256": "f8b3aeecf89ccc4cb17a04e1821e819275de9fc0c659ab922e95e99f23ab7889",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/fr-FR/file-de-livraison-photo/index.html",
-      "sha256": "54d1d9621760a1d4727222087b082aaa98c50980e15b5d42596c914e4c23db0f",
+      "sha256": "39a5351a4ee32c97c1130ca4c1dc417c488c36309e90cd705dfa02e5509f1ba0",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/fr-FR/index.html",
-      "sha256": "663dec3377cf4347171b80accc4112028e1f8b128be2485ee2c95a70929a33fa",
+      "sha256": "9bfef1fae5dd3113759063435b905e5755816715dee910d8647561e24a6efaf4",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/fr-FR/modification-iptc-exif-et-xmp/index.html",
-      "sha256": "110dc9d893adcdc467e992699e5eedaf6047cdca595805a83e2d4339bb376cd2",
+      "sha256": "c5621fff22607b54c54db009378c94027762685faf7958db3056ae0e6fb003e4",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/fr-FR/nettoyage-des-métadonnées-privées/index.html",
-      "sha256": "72fe153cf11e0f63fde7b1c5270a66aa4886a6c59bca9aaec6b71917f8facaad",
+      "sha256": "f90a8467bb51db75010fd9c78f650876c08715e07aa51223d80ed0104877edd7",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/fr-FR/préréglages-par-lot/index.html",
-      "sha256": "69ceb796a1591b7aa9aec8caf06364559f0e7c73b4f2e02767265a8c65c23cc7",
+      "sha256": "99fcbc085e6e334527c4315031a8478ed363a24a63b6e7809efd6d4dd1e09170",
       "owner": "generated",
       "featureIds": []
     },
@@ -378,91 +378,91 @@
     },
     {
       "path": "blog/it-IT/coda-di-consegna-foto/index.html",
-      "sha256": "5b81c937285eb5deef899bfc1a582a5f3bcc4a138741eea30dd052b30ae253e7",
+      "sha256": "de7dc00a93c9b47f4da26c63a048f5adc2340e6427461739f0fa606fb26cad49",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/it-IT/index.html",
-      "sha256": "ceebae7afafed64769c075d327d377e1a024dc9c3c36f2c2aaac9289db42acb9",
+      "sha256": "6860f9825ccce810614b7a7eb5af913e80264e0703821c331133d9e020e5b123",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/it-IT/modifica-iptc-exif-e-xmp/index.html",
-      "sha256": "304f0838867177ad8269f475d34aa56bca69148ed10ef5e2aa9eb97350254810",
+      "sha256": "e454146bc89002d27d751637415e2f6dac2abe1a8ff20f2f72e1739e191a6850",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/it-IT/preset-in-batch/index.html",
-      "sha256": "7b9d41aaec70c763334c33c8de6d34a1b22b51af3e57365014ff5841d1fb26bf",
+      "sha256": "375902b87dcc94c3d28fcb15874f09f95aa72596bbd72cc6eb9e9ed2516e9113",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/it-IT/pulizia-dei-metadati-privati/index.html",
-      "sha256": "05634dee7ddd3933a507da91d5df1b0cc0e01ecca2e64a3381481b632259489a",
+      "sha256": "d789574dc3f1073484addab621385880d57119f556e0d0f06916b141214697ac",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ja-JP/index.html",
-      "sha256": "83c22ffa386bcc2b7b0e299883e73e069679e5da8d63485fc4a654dc3d92854c",
+      "sha256": "68bcc9e79f85db6f147554cfe7788beab48ee3e8012bbb50f47449f3d33ed5b8",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ja-JP/iptc-exif-xmpの編集/index.html",
-      "sha256": "5441efd32d4b6de0770b4fc611b074a78bbda92320011c45b74acfc5dd40ea5a",
+      "sha256": "4d97503b4d58dd5352f0c93e656ce656d0ded6d4a922a325b9e4445a2536de5c",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ja-JP/一括プリセット/index.html",
-      "sha256": "630426abfe1792ed564aa17f8d15da058c993e99d3ffaaaf7087701c9750a28f",
+      "sha256": "a041108a0d3b8e60ce579c574efde763dd0c37395970b8032e1b272e96c044ec",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ja-JP/写真納品キュー/index.html",
-      "sha256": "6e5c0f36b4c1cd0d6fb194a9bafab9417e89bb638ee6cd6d37d3c9ba8b53c147",
+      "sha256": "428857d70bec11a9db281ccf39e45badd89f5e6982ea06f30cc4129e13c3500b",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ja-JP/非公開メタデータの整理/index.html",
-      "sha256": "0d9b63e9347ebb7a6f1c334fc3c8388d1a9b2407b7828fbff2d5f09786bb9f97",
+      "sha256": "761f204de78ad12f13e4b074adbc16e3d9a9cae0d9c891b31a3c4d7b296c4a46",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ko-KR/index.html",
-      "sha256": "27637dfd3354fd6bb8a604e05b9a5891144c0ef42ab1bb2eee4fb01b2ae48fc7",
+      "sha256": "007c0e85fad7e2faa7fa44bd74ea22fb1f45dfe1d488d00d028223ba3a1cb296",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ko-KR/iptc-exif-xmp-편집/index.html",
-      "sha256": "be2755fc72c1e9ee15f34f88c091ddecaa9104248421a9b4866b27855b765835",
+      "sha256": "287ff1bdea7fe67e0a628385c43696e7c718b3ef995097cd8b69a6c9d2c02031",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ko-KR/비공개-메타데이터-정리/index.html",
-      "sha256": "5792011b8617f40269decbb6ea60283006530ccb5fc99031673ebfc84aba5361",
+      "sha256": "bc144ee84be32386fb75596b71ed35ae2067d81f92c45ed513c28d114b9bbfac",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ko-KR/사진-전달-대기열/index.html",
-      "sha256": "b2e2d36ca4a1cb5e2dc0dd8133ef5d3feb7fe0f9e4169e9854264a0d1e1817f1",
+      "sha256": "4c3d320887ee1791f681549bb6642babff97409b02d090c8eb3ebb0ba645b244",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ko-KR/일괄-프리셋/index.html",
-      "sha256": "6faba81cfcc92b6631693355ae10aca467d381982fbea3c872e97af09b7e0d75",
+      "sha256": "0106b197383fce4ab716a32f4f51b6d4ec3085755333cc78415d2862b8f3d0b1",
       "owner": "generated",
       "featureIds": []
     },
@@ -486,61 +486,61 @@
     },
     {
       "path": "blog/pt-PT/edição-iptc-exif-e-xmp/index.html",
-      "sha256": "45d4a00e054e43b42d985fd823ab359f7e14f0ec3bafb9cfbd6a1b9945ffbe25",
+      "sha256": "bab52f9e9d45746d33d9ac2853db4f8f22ecbb04b1ccc07cf7c14056c130adcd",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/pt-PT/fila-de-entrega-de-fotografias/index.html",
-      "sha256": "6b74e805181fdf919c7369179a5eefb4100874c2871e828a65dc40db0565a454",
+      "sha256": "fb4cea3192dd6be2e6dede95c4cdd6121182613dd856d6bd6baa8ac1847a6bd1",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/pt-PT/index.html",
-      "sha256": "4fcffb1545997f1c597b819e98ed8ee5dfc1fab0d0c0491ac7965906208bb165",
+      "sha256": "e03cc2679bbc6624647040f537dfb8fb99f06ab6d26183a051c1a39ce35fbe5f",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/pt-PT/limpeza-de-metadados-privados/index.html",
-      "sha256": "fbe5741f40549e3df1b4ed863e53c7211e41eec55781a421cb64c7b87d0e6d58",
+      "sha256": "d30973f1277a67e570303253f707c955fbd1e9b89b8933250bf240771ded1c10",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/pt-PT/predefinições-em-lote/index.html",
-      "sha256": "c6630dda7867ca2c86b2adcebc70e9fdf1585e7863d901fa566f1c736c4b761a",
+      "sha256": "2107fd1d07bdc178708ad0dd29bffd5f7fec9d79e3cdb7c7deb71a8234be9dad",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ru-RU/index.html",
-      "sha256": "177490541e6ebfba513835e22c5d3375732650099ee76f4218e827fe0032db62",
+      "sha256": "76055608c642d9a9f8306f4b6aeaa952d998d5d4f5f05a0c4544e629d53534a4",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ru-RU/очередь-передачи-фотографий/index.html",
-      "sha256": "0a8cc60922a3406d27d42848e9f0d85b7e99f50d4a5cab0bb1cb665949e9c4a3",
+      "sha256": "e1b55dffeb98a72c0708ba0356c89d4efaeb64d28706470a7532436da4e4459c",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ru-RU/очистка-личных-метаданных/index.html",
-      "sha256": "962f619211835d500e75db1141d22f782a3141ae7d18374e9ea2b289f407a458",
+      "sha256": "dce562cf5d361fae0d07d368675e8ebf7187750c479eacada91ebda15a33b6d9",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ru-RU/редактирование-iptc-exif-и-xmp/index.html",
-      "sha256": "e1c86ecb24678c152d29dc544b60145703df967025e5a9d0f0208fd29b78c138",
+      "sha256": "d65f85d70da8454998cb709dc85484f9b710725cac1ee171c3ccf461590828af",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "blog/ru-RU/шаблоны-для-пакетной-обработки/index.html",
-      "sha256": "769187e48afa73359fe6d6b864f4795b542dd0fae01159ee83ed1a75483e4de6",
+      "sha256": "5f2b601c4e93a3139fce221020c3d08c5db453da3a86c76dac2be922674b4516",
       "owner": "generated",
       "featureIds": []
     },
@@ -552,49 +552,49 @@
     },
     {
       "path": "de-DE/about.html",
-      "sha256": "dd9df01a7e216e699aacd5a446e3932a3d3d63a0ab0dc263c08b16dc4d5dfbd0",
+      "sha256": "aeb235696f14ca13f09d863d11bb6128fe230fa0b15546007378d85abd47e199",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/features/foto-übergabewarteschlange/index.html",
-      "sha256": "a7c787875ca6baf1e3901b30d9d77a365672104126c41bda8503790d326a2fd2",
+      "sha256": "76deacea975b9791d889caf905dbd7ef5e8d0cd1806856e1fe0411575bc43268",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/features/iptc-exif-und-xmp-bearbeitung/index.html",
-      "sha256": "67e5a24d0c49d4e50ad0e57b82e7f13fb7142ca2898f4b7d0e7ed18931f11430",
+      "sha256": "432aee67dc0cf4ac0248033e8c5d77ffed235c70604e303edef2c5a4b1bba795",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/features/private-metadaten-bereinigen/index.html",
-      "sha256": "eaa832d0c7307d058654f74ad63486f6ae6b4d1cf2e1b4c31e9f8ff57fc254ab",
+      "sha256": "0756377a6f648e4e7c682e4d8dac2c3d0db958b6d79538dbfc761378e1ef1dce",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/features/stapelvorlagen/index.html",
-      "sha256": "1d665b7c77dd3b1598123e2003112114c2ec404f7b5526c7e1a1811dc160d7d8",
+      "sha256": "a224f642767c06cc9a755342ff9618209ad1f30addffa62c6e6e782b64ca9f15",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/index.html",
-      "sha256": "aacf17ff323dbb041d622e5c4afb8afcc41ffdd14a3b0302856f025395db10e2",
+      "sha256": "d25147b6a880d65c6088017b32e71d5c5df7a667ce2ccf0706288da4ba741193",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/privacy.html",
-      "sha256": "30e78c0eb444b73b73ec7c2ae3cebe9ac03cc2d898f4a5480a5bc6fafb0e6ce9",
+      "sha256": "a9b1864ada827294ed40115d8e9d5b3a48bfd523bd96756a1fd87368564ccefc",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "de-DE/support.html",
-      "sha256": "a856fcde29b73b4613b2e34a558e86506f3bd3d60a0e884d14356881a70da56c",
+      "sha256": "7f400f802d29f957cb7916646cc6ff256429aa209f4679ed16a35c805d99b0b6",
       "owner": "generated",
       "featureIds": []
     },
@@ -654,49 +654,49 @@
     },
     {
       "path": "es-419/about.html",
-      "sha256": "9c2e7a07185b06afb7c8e8329b32b5417f269943d2b2342147e0d129da18f2dc",
+      "sha256": "8cfab0ea786347aae64ec11a1a3e64af74c818cf82f06b637176b2e10bc741d2",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/features/ajustes-preestablecidos-por-lote/index.html",
-      "sha256": "08a6278a5e2434a16278b921f8d1a476c910716026fd1d2a8bdfb234f63499fc",
+      "sha256": "05911e1a967a4cd563dd84149dca619f536f3d87883751be5e4c158d487e2f58",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/features/cola-de-entrega-de-fotos/index.html",
-      "sha256": "244c24d1324423dafe73a176d96867bdd0c7238a2a1c8769ef9a6ac613c0e5d5",
+      "sha256": "d4cc3496843ba07a68dc3b86608517ed26b32b767a2a12d5f320ca7213c7063f",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/features/edición-iptc-exif-y-xmp/index.html",
-      "sha256": "58e1d812d98d3c9cc5da6d9add74277e0f3c9f14bcd0d00553a23140e97d3d39",
+      "sha256": "fa4396a9cc4095ee1a4333901b8b40cdd5ac473fd25c662035f45d807c6b0f9e",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/features/limpieza-de-metadatos-privados/index.html",
-      "sha256": "1c5d937422844dd9beadf7b4d5f71391542c18c900527e99f154f354f013b19f",
+      "sha256": "4f34f04ded11c290e9ac6ffbf7cdb4739e103e8f49ea7b2ea161dd4e6182ba67",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/index.html",
-      "sha256": "339958b49ff01bef8bba58d6074734c9c15a5e993968280800799cac52e94eef",
+      "sha256": "3b1bca5113aa76ec4143405fe309ca1dee7c3b1c0c6c65cb0c702d68865197a3",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/privacy.html",
-      "sha256": "c5f2a44df62578dd64b5075048778f015323fb02fe7d65a2a3304132661d92d4",
+      "sha256": "4daacec9d8c26c8f3ff3a68f55e8c8e2386ca12fe27001ec1ff1f4dccf1be265",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "es-419/support.html",
-      "sha256": "7a97540aa6b5ee646d695078511f4b30d67847ba401bb8f557f885fa6b5b8778",
+      "sha256": "c63b01e33d34bd307806d1379371acf83c4c847c7d704b72b091b4adcca8633b",
       "owner": "generated",
       "featureIds": []
     },
@@ -732,43 +732,43 @@
     },
     {
       "path": "fr-FR/about.html",
-      "sha256": "6ed3dfd436813061c1f96fbb10d581c7ea5074b41b7e8ed3d2677707dad89cf5",
+      "sha256": "632b88ee69658544d169a681e38d2ad0655a1970fc3aa722cf51d9bfe77087e7",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "fr-FR/features/file-de-livraison-photo/index.html",
-      "sha256": "0e158a204e93ec1e6ec8a25d22fd39588be690d3389436cc8f21f68efc7bc35d",
+      "sha256": "c2f3572051dff29a36a4036a9f945a91ce8bf99c4ca7ccf84189890e6f09156e",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "fr-FR/features/modification-iptc-exif-et-xmp/index.html",
-      "sha256": "a789b4f850dc88490e1ca6395634988f964d54e34b89be101b01e7e59d43aaae",
+      "sha256": "af45b40eef32b00b6b474757cd5df71df560890de657de0ef0d1c2e08f57e59e",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "fr-FR/features/nettoyage-des-métadonnées-privées/index.html",
-      "sha256": "cfb7f504fbe8b526d738fd9356db02d99b137526158521b93ec8a67f240c0ce9",
+      "sha256": "52d42099620625625789ddae1b74f14c936c25844fee52a1935fc7bc7009199b",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "fr-FR/features/préréglages-par-lot/index.html",
-      "sha256": "f5cb22702e62357521d25225369458dcedef1e94f5bef7dfb072117480a9557b",
+      "sha256": "b5815d1a4c9c19854118e573b71cdf14e529924bbfd8e570e9770d432a610152",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "fr-FR/index.html",
-      "sha256": "ee958d53a840bef7db55fd71fd19c89f4984673b849bf30aaa2cf3bd8a081a8a",
+      "sha256": "6a5b64ad26c47717bd156f46dbcc76898c98bedab14200204db86e21abf25ab6",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "fr-FR/privacy.html",
-      "sha256": "c63455f8e1503bc7223697e3bbb84c3e47979fce6df532ee80aa109d4189ab6a",
+      "sha256": "c5a7c55cc58271cee858e8bb02bfa98aae846fd9fcb3cb68c4a4583155fbf05e",
       "owner": "generated",
       "featureIds": []
     },
@@ -792,43 +792,43 @@
     },
     {
       "path": "it-IT/about.html",
-      "sha256": "db92abd574ff5de29233a3517362edaf3ea41514ed2fae5f70037142cc6ca02c",
+      "sha256": "b161bb5334f84de16974360e6d4fe1eb4514e65f3bd74632c5b3f0c4d33bfa4e",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "it-IT/features/coda-di-consegna-foto/index.html",
-      "sha256": "8db06c6b0240eefedb346abfcbc959a3beb12dd7abf654f7084d35bda88d08e0",
+      "sha256": "e925a4b1967c05a4b4e28d9d3cdc0e5411ef1598c86a466131be1363a366772c",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "it-IT/features/modifica-iptc-exif-e-xmp/index.html",
-      "sha256": "c8898755936be3a92f1b5ceb578c1362e1857cb1d143455e17046bd64c9dfd1c",
+      "sha256": "76137ba64c49780e709fe2dde4ed6e764f186d026762088d8dbb0c39a541e9db",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "it-IT/features/preset-in-batch/index.html",
-      "sha256": "7447a1747bb55eb4cf3e0265a2d0c80802b40bad8cd6d06fe084fcd5c3072530",
+      "sha256": "9020020461187efa8042c2f240d9c6fac6202cd4147281a6c13c64c40f813de8",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "it-IT/features/pulizia-dei-metadati-privati/index.html",
-      "sha256": "e81ab8516e8708c566ebfeeba15f97430791ed9bd863cb49cde1292c68aaa52b",
+      "sha256": "1bd7a4e453a1f6d88d9f8a4cd4f11046f1adef5d69e025a92203cc87b8d6df4e",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "it-IT/index.html",
-      "sha256": "ed1aa3f07fabbf6c7ac0edf27bf99fdcf970aaed778b45d40cffa03acf5e5bea",
+      "sha256": "f13cbcf4641bc6e5be51518f0faeef090f6c364bf2323871c15fbd6d1ee854fd",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "it-IT/privacy.html",
-      "sha256": "bc6183db0a746b24a3dcfc31683d8d89f0e41ef41f76c96831fcf865e51b60e4",
+      "sha256": "11d5f3223cdcc5641b0edcb3b7c46888294e45e2e4ace58453bd9ef11d33a052",
       "owner": "generated",
       "featureIds": []
     },
@@ -840,97 +840,97 @@
     },
     {
       "path": "ja-JP/about.html",
-      "sha256": "1a4b46d5500bced4274722ebf985f320dc18d2f934fee1ed0f04eeeec3248ae5",
+      "sha256": "66f7b221d3f3c234b5cf7b36db56041c5f3393874d2333b2baa5cdb98c34c9e2",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/features/iptc-exif-xmpの編集/index.html",
-      "sha256": "301aa7135d85b37af5aeba05dc811076bae4e4d0922a4d09716d480e4c578321",
+      "sha256": "230d89ea691199e0363e998e8cbc8932f4fa19a7315ca7e8a713387d65ab336d",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/features/一括プリセット/index.html",
-      "sha256": "ee0ff657bd339c5e0d18eb5fcd489e5c75b0382e087c2b91a383e686f531fc22",
+      "sha256": "27c6711d16511ca69b73e7195eb1807f97561b562f43f95638ca861589d6900c",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/features/写真納品キュー/index.html",
-      "sha256": "b681cf4e87dfbe166a3dafde164558b2868e9f4987a5bf4dcd4e1ac071c5857b",
+      "sha256": "8c4c317ca2a6ef042139b11f041473e84fc3f87bf8c3b22f97eda79753b30671",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/features/非公開メタデータの整理/index.html",
-      "sha256": "0f954a29832b5638d426702ff8dc7dba8e5a224708dac9b28e43bdc21f000c7a",
+      "sha256": "21ebb1cb79de1b55a4b8659922aaeb4dafdbaa42fe269952c534d7eb5a5d0bdd",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/index.html",
-      "sha256": "05f1f6cdd2216b178d047c492ba3f94f7b5eb029527d0231c31cb9c8e4e67ea6",
+      "sha256": "7614c7631ed40bc5be4a6e592dc54ec4fc030941f7bfdbfefcb9240917f8a0bb",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/privacy.html",
-      "sha256": "0dac772f4449c872b18b52573868200c270b89647c3c0c7e57393007de9f8c7a",
+      "sha256": "92f50b616b6cc7694c4f369cfb3e2d92855d438357a7359931635d43aa84594c",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ja-JP/support.html",
-      "sha256": "1a7fc58e31f27b63d42e6ce2d4ee2dda8f33e21c82cb42805f9ca1f7b86ebe3a",
+      "sha256": "3faf95ed010e823c342c0388e10dbb2981d7d823c676673afd0b33a40d6a717a",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/about.html",
-      "sha256": "08166bb8cd98e5c6f319797c430ede45b393a369bc2409a0aaa7b9787dfb0413",
+      "sha256": "c8dc13bd846f368905b6fcd59f3b0e0620ac86f99240cc16d1aa53888b867ba9",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/features/iptc-exif-xmp-편집/index.html",
-      "sha256": "aee11e26898aa8be1f64696eb6f9e7bf2dab7d88b8ead0b774acc01c32715426",
+      "sha256": "6ecfaef09264bfc9643ba64dda4ff8deb8f2e02768948a95b8e6c1cb2f8f2c3c",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/features/비공개-메타데이터-정리/index.html",
-      "sha256": "d2d975085b42128575d7c8f0708d2732b763e123844eb7706730cfbc87398185",
+      "sha256": "c54ce05f39b1daea01cf0ca6225ae6b2ea99b56c27db1b6bf7a3929c62b819f8",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/features/사진-전달-대기열/index.html",
-      "sha256": "f61d3890b7d0c9be0007912146abdfca5a5339e3e90b57481ba71f1f5636162b",
+      "sha256": "edbecb309a9ca1dd8de2e9e7be49aa23198e621b2f50190661346b45c86b12d5",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/features/일괄-프리셋/index.html",
-      "sha256": "0a18aa4a12db325267d463518df41ce75eb4bcf64d23fac4ad1b86f21609b0e1",
+      "sha256": "5067efc1e4d77f3f96c236eec718aa4c0567ed3cfd742b7233459acbd2fad3f4",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/index.html",
-      "sha256": "e60a2988a8e3dfb90d7168f8e8994fa5bdf13c06cbec3d205c994edcec0dd71c",
+      "sha256": "fb7f5a3f38a9e3dbda0c4c91a355c6414d7793c90a699af9c3b92907dcb4e6d9",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/privacy.html",
-      "sha256": "82a9d30d72e34f577fca4500f026705611c6b4375d0fb696c75b35ff2355380d",
+      "sha256": "2e166dc2c1c4d67be0da7e102c694aa052cf497be9784eb3fb9a1f4af66ec1eb",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ko-KR/support.html",
-      "sha256": "bfcc4af77f10a73db64f4df3e1bdf55cd641b54ce42ae8b62584d1a2a65f92b1",
+      "sha256": "1373ef1a9b11795f0cb6e28915b1feb5f7a6fe7013a2737f1462362ed8a509bb",
       "owner": "generated",
       "featureIds": []
     },
@@ -948,43 +948,43 @@
     },
     {
       "path": "pt-PT/about.html",
-      "sha256": "8d500ce45dc2564eb8c1f0fa35e5b408e300fb3595eb8186ca2601169cab0ec6",
+      "sha256": "0062a88b587311d6b97a3dc0216495d68c90c7605f917c3beac6d5a222d8d587",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "pt-PT/features/edição-iptc-exif-e-xmp/index.html",
-      "sha256": "1278218cfbac47a3db7ab0d09eb6d7fcead998142b86eb4915e2a376a006c8ff",
+      "sha256": "e6d4d013641d1ca09199f6ebad781fab5de66bce5fb22e96d9a0282de80c49c6",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "pt-PT/features/fila-de-entrega-de-fotografias/index.html",
-      "sha256": "fb522a5bcfcb7de7f39c56971eb925c9762fb71774d81310204e588f4a8c068b",
+      "sha256": "32ba65078d17e65064c7df40234cea9b0c8acf88991d7b2982e35fc3c85cd175",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "pt-PT/features/limpeza-de-metadados-privados/index.html",
-      "sha256": "b1b53113aabd0bec404ac9a03ed250f852df7db774760b695bf9a6f6cb78edde",
+      "sha256": "ff2ead3af69c7cb62cf856d715aaee2b6574bc7fa9646b1735f360751e34a848",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "pt-PT/features/predefinições-em-lote/index.html",
-      "sha256": "10994b102eebcbdcc3af42c09485c0b5f8abcdbc549f74299fd5aeadf4d3469f",
+      "sha256": "2bed59db991a96a7b8451c99f54ce01350b5ff475e2fb288e3f5e9847151d637",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "pt-PT/index.html",
-      "sha256": "ed989b17fc9c0bf7272da5d71e09762fc12407a7b8e5245ee2519ed1a77a25ca",
+      "sha256": "75b444fb93271f2f2a783453fd6ab91b45e4770d7cb4ceddffe3e3b3c5f08847",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "pt-PT/privacy.html",
-      "sha256": "81289448cef0ebd032c70d2cabdba2f93e543e5b63d1a4be56edbe35549ac682",
+      "sha256": "9cfa59858e8de2b3cab78866f184a973c8468a646b3d0393732c03404c9c0ce1",
       "owner": "generated",
       "featureIds": []
     },
@@ -1002,49 +1002,49 @@
     },
     {
       "path": "ru-RU/about.html",
-      "sha256": "a009230833727bf9016aa47b3324ea6ae639f396057c0240b87b5ffd35c3474a",
+      "sha256": "4a7f50c2b1ec09363822690754c517d3203a5ab54a87997443ff23c572afaa68",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/features/очередь-передачи-фотографий/index.html",
-      "sha256": "ea4acd997fa94892473e641b66aa8f6daa7f52f20d2d6a4736cd8abb72ae1c91",
+      "sha256": "7b4ec053cb2d04a5a0acb154f71a5e1336bddb83637278ee916f7a28c6bfdc26",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/features/очистка-личных-метаданных/index.html",
-      "sha256": "82629f2f3217c29ba27daedf47d3da7b3c5d38f154bcfebb60076dd819b4a2fc",
+      "sha256": "e1832e3ba3db511f97ae13aa0adbee6f674641e38f3b365baaa5126b1cfb5cce",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/features/редактирование-iptc-exif-и-xmp/index.html",
-      "sha256": "4f3a1c169ab1e2fb3395eb395d2bb148459055eb5226a1bf75a04e011ee51aa4",
+      "sha256": "0e5d39edd2b3e11a8729e17346a095cef5a1fb240da8162d007c03fb515e10a0",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/features/шаблоны-для-пакетной-обработки/index.html",
-      "sha256": "e7be439f278b495d17bec44192a51a8fe8687659e89070a8427d046f7c7ac51c",
+      "sha256": "5fbf5d171b9f4b0bd47b5f879ca7d2c6d32c2d24ae408d92ee2701718d67245f",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/index.html",
-      "sha256": "1045f2d9d40dcbd38c9a90a2f7ebd8a6986159d20a6c107597ef4c810d73f1e2",
+      "sha256": "d5fd56649367a011cd221a8779ff75b0756c26031bdee2e10796a56de2209c30",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/privacy.html",
-      "sha256": "d2f542e2c53414c6d19deec23b8212f0b77ad29b57ab9aa9d9f2499fbfdc92a8",
+      "sha256": "2119bc072a418706e94f6de95cd650918e1cfa50d36db63e564672b430304010",
       "owner": "generated",
       "featureIds": []
     },
     {
       "path": "ru-RU/support.html",
-      "sha256": "1259bf888c8dac63ada6e2601be02a6b4a96125b4d8c10e89ee734bad9ce5b83",
+      "sha256": "7df5fa013e352a18614ef8857825c57a35300cf76fd29e214ac34026efbea8ba",
       "owner": "generated",
       "featureIds": []
     },
