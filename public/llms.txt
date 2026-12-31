@@ -13,3 +13,5 @@ Edit supported photo captions, keywords, credits and copyright. Reuse presets, i
 ## Download and privacy
 - https://play.google.com/store/apps/details?id=com.wkq.caption
 - https://wukuiqing49.github.io/agreement/cm_privacy_policy.html
+
+- FAQ: https://iptc.pages.dev/faq.html
