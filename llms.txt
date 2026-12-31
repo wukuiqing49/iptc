@@ -166,3 +166,5 @@
 - https://iptc.pages.dev/ru-RU/privacy
 - https://iptc.pages.dev/ru-RU/support
 - https://iptc.pages.dev/support
+
+- FAQ: https://iptc.pages.dev/faq.html
