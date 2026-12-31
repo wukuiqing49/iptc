@@ -189,7 +189,7 @@ def action(c, prefix=''):
 
 
 def store_details(c):
-    return f'''<div class="store-details"><p><span>{esc(c['storeName'])}:</span> <strong>Photo Metadata &amp; IPTC Editor</strong> · AndroidManTou</p><p>{esc(c['storeTerms'])}</p></div>'''
+    return f'''<div class="store-details"><p><span>{esc(c['storeName'])}:</span> <strong>Photo Metadata: EXIF &amp; IPTC</strong> · AndroidManTou</p><p>{esc(c['storeTerms'])}</p></div>'''
 
 
 def image(name, caption, prefix, eager=False):
@@ -634,7 +634,7 @@ def build():
                 ET.SubElement(video, '{'+video_ns+'}'+key).text = value
         ET.ElementTree(video_map).write(stage/'video-sitemap.xml', encoding='utf-8', xml_declaration=True)
         (stage/'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: '+SITE+'/sitemap.xml\nSitemap: '+SITE+'/video-sitemap.xml\n',encoding='utf-8')
-        (stage/'llms.txt').write_text('# CaptionMeta\n\nAndroid photo metadata editor, listed on Google Play as Photo Metadata & IPTC Editor by AndroidManTou.\n\nEdit supported photo captions, keywords, credits and copyright. Reuse presets, inspect metadata cleanup, and deliver processed photos to a user-configured server. Format support varies. Metadata cleanup does not guarantee anonymity.\n\n## First-party pages\n- '+SITE+'/\n- '+SITE+'/en-US/\n- '+SITE+'/blog/en-US/\n- '+SITE+'/en-US/support\n\n## Download and privacy\n- '+PLAY+'\n- '+POLICY+'\n',encoding='utf-8')
+        (stage/'llms.txt').write_text('# CaptionMeta\n\nAndroid photo metadata editor, listed on Google Play as Photo Metadata: EXIF & IPTC by AndroidManTou.\n\nEdit supported photo captions, keywords, credits and copyright. Reuse presets, inspect metadata cleanup, and deliver processed photos to a user-configured server. Format support varies. Metadata cleanup does not guarantee anonymity.\n\n## First-party pages\n- '+SITE+'/\n- '+SITE+'/en-US/\n- '+SITE+'/blog/en-US/\n- '+SITE+'/en-US/support\n\n## Download and privacy\n- '+PLAY+'\n- '+POLICY+'\n',encoding='utf-8')
         (stage/'_headers').write_text('/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n\n/assets/*\n  Cache-Control: public, max-age=3600\n',encoding='utf-8')
         files=sorted(p.relative_to(stage).as_posix() for p in stage.rglob('*') if p.is_file())
         code=worker(files)

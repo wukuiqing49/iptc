@@ -41,7 +41,7 @@ COPY = {
         'supportTitle': '使用帮助与支持',
         'supportIntro': '需要帮助时，请说明操作步骤、照片格式、Android 版本和应用版本。请勿发送密码、服务器凭据或未经处理的私密照片。',
         'supportQuestions': [
-            ['从哪里下载？', '通过本页的 Google Play 按钮下载；商店标题是 Photo Metadata & IPTC Editor，开发者为 AndroidManTou。'],
+            ['从哪里下载？', '通过本页的 Google Play 按钮下载；商店标题是 Photo Metadata: EXIF & IPTC，开发者为 AndroidManTou。'],
             ['支持哪些 Android 版本？', 'Android 7.0 及以上。不同设备、文件格式和系统权限可能影响具体操作。'],
             ['写入后没有看到字段怎么办？', '先在应用中回读生成后的文件，确认查看的是处理后的照片。也请检查所用查看器是否读取相同的 IPTC 或 XMP 字段。'],
             ['上传失败怎么办？', '先确认服务器可达、登录信息和目标目录正确，再检查队列中的具体失败信息。服务器需要由你自行提供和配置。'],
@@ -87,7 +87,7 @@ COPY = {
         'supportTitle': 'Help and support',
         'supportIntro': 'For support, include the steps you followed, photo format, Android version and app version. Do not send passwords, server credentials or unredacted private photos.',
         'supportQuestions': [
-            ['Where can I download the app?', 'Use the Google Play link on this page. The store title is Photo Metadata & IPTC Editor, published by AndroidManTou.'],
+            ['Where can I download the app?', 'Use the Google Play link on this page. The store title is Photo Metadata: EXIF & IPTC, published by AndroidManTou.'],
             ['Which Android versions are supported?', 'Android 7.0 and later. Devices, file formats and system permissions can affect specific workflows.'],
             ['Why can’t I see a field after saving?', 'Read back the generated file in the app and make sure you are viewing the processed photo. Check whether your other viewer reads the same IPTC or XMP field.'],
             ['What if an upload fails?', 'Check server connectivity, sign-in details and destination permissions, then inspect the failure shown in the queue. You need to provide and configure your own delivery server.'],

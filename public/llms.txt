@@ -1,6 +1,6 @@
 # CaptionMeta
 
-Android photo metadata editor, listed on Google Play as Photo Metadata & IPTC Editor by AndroidManTou.
+Android photo metadata editor, listed on Google Play as Photo Metadata: EXIF & IPTC by AndroidManTou.
 
 Edit supported photo captions, keywords, credits and copyright. Reuse presets, inspect metadata cleanup, and deliver processed photos to a user-configured server. Format support varies. Metadata cleanup does not guarantee anonymity.
 
